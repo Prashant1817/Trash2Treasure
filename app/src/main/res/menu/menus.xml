@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/profile"
+        android:icon="@drawable/icon_profile"
+        android:title="Profile" />
+
+    <item
+        android:id="@+id/wallet"
+        android:icon="@drawable/icon_wallet"
+        android:title="Wallet" />
+    <item
+        android:id="@+id/faq"
+        android:icon="@drawable/icon_help"
+        android:title="Help" />
+    <item
+        android:id="@+id/logout"
+        android:icon="@drawable/ic_logout"
+        android:title="Log Out" />
+    s
+
+</menu>
